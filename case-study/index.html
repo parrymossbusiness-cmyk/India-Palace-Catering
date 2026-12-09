@@ -332,6 +332,34 @@
         .example-grid .stat span { display: block; margin-top: 8px; font-size: 0.94rem; font-weight: 300; color: var(--cream-soft); }
         .example .swap-note { margin-top: 32px; font-size: 0.88rem; color: var(--muted); border-top: 1px solid var(--gold-line-soft); padding-top: 20px; }
 
+        /* Event photos (Kabir's real photos go here) */
+        .photos {
+            margin-top: 40px;
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr);
+            gap: 28px;
+        }
+        .photo-slot {
+            aspect-ratio: 4 / 3;
+            border: 1px dashed var(--gold-line);
+            background-color: var(--bg-card);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 24px;
+            gap: 8px;
+        }
+        .photo-slot .photo-label {
+            font-family: var(--serif);
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--gold-bright);
+        }
+        .photo-slot .photo-sub { font-size: 0.9rem; font-weight: 300; color: var(--muted); }
+        .photos-note { margin-top: 24px; font-size: 0.88rem; color: var(--muted); }
+
         /* Quote */
         .quote { background-color: var(--bg); text-align: center; }
         .quote blockquote {
@@ -395,6 +423,12 @@
         .foot-links { display: flex; gap: 24px; align-items: center; }
         .foot-links a { font-size: 0.86rem; color: var(--cream-soft); text-decoration: none; }
         .foot-links a:hover { color: var(--gold-bright); }
+        .credit {
+            margin-top: 28px;
+            font-size: 0.8rem;
+            color: var(--muted);
+            text-align: center;
+        }
 
         @media (max-width: 860px) {
             .topbar { padding: 16px 20px; }
@@ -402,6 +436,7 @@
             .client-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
             .problem-points { grid-template-columns: minmax(0, 1fr); }
             .example-grid { grid-template-columns: minmax(0, 1fr); }
+            .photos { grid-template-columns: minmax(0, 1fr); }
             .contact-row { grid-template-columns: minmax(0, 1fr); }
             section { padding: 68px 0; }
             .hero { padding: 120px 0 64px; }
@@ -568,6 +603,21 @@
                     </div>
                     <p class="swap-note">To make this real, Kabir supplies one event: the venue, the guest count, and what happened, with a timeframe on every number.</p>
                 </div>
+                <div class="photos" aria-label="Event photos from Kabir">
+                    <figure class="photo-slot">
+                        <span class="photo-label">Kabir&rsquo;s event photo 1</span>
+                        <span class="photo-sub">Food, setup, or the event in action</span>
+                    </figure>
+                    <figure class="photo-slot">
+                        <span class="photo-label">Kabir&rsquo;s event photo 2</span>
+                        <span class="photo-sub">Food, setup, or the event in action</span>
+                    </figure>
+                    <figure class="photo-slot">
+                        <span class="photo-label">Kabir&rsquo;s event photo 3</span>
+                        <span class="photo-sub">Food, setup, or the event in action</span>
+                    </figure>
+                </div>
+                <p class="photos-note">Placeholder slots for Kabir&rsquo;s real event photos. These boxes will be replaced by his photos once he sends them. The hero image above stays as it is.</p>
             </div>
         </section>
 
@@ -621,6 +671,7 @@
                 <a href="/case-study/">Case Study</a>
             </nav>
         </div>
+        <p class="wrap credit">Hero image: Pexels photo 30584407, gold ballroom, Kuala Lumpur.</p>
     </footer>
 
 </body>
